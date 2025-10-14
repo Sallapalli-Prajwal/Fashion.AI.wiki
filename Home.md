@@ -1,3 +1,5 @@
+
+
 <!--
 OutfitVision – AI Personal Stylist
 GitHub Wiki HTML Page
@@ -291,6 +293,10 @@ CMD ["node","server.js"]</code></pre>
   <div class="footer">
     Tip: Link your Figma mockups and add screenshot thumbnails under <em>Mockup Interfaces</em>. Include a short demo GIF in the Gallery section after alpha.
   </div>
+  <p> screenshots </p>
+<img width="1311" height="812" alt="Screenshot 2025-10-14 100343" src="https://github.com/user-attachments/assets/4e2131f9-7a90-4ece-84ca-2d04cf36eb33" />
+<img  width="1271" height="788" alt="Screenshot 2025-10-14 100359" src="https://github.com/user-attachments/assets/6333f0ba-dff0-4b56-b063-1ed96bfc54f2" />
+<img width="506" height="473" alt="Screenshot 2025-10-14 100533" src="https://github.com/user-attachments/assets/dd14bef7-9a7a-4296-88d0-c4e2598806fc" />
 
 </div>
 
