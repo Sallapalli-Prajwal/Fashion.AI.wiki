@@ -1,7 +1,7 @@
-# Fashion.AI - CS651 Project 2 Wiki
+# Outfit.AI - CS651 Project 2 Wiki
 
 ## Application Name
-**Fashion.AI** - AI-Powered Outfit Analysis Platform
+**Outfit.AI** - AI-Powered Outfit Analysis Platform
 
 ## Deployed Application URL
 🔗 https://outfit-vision-4018057728.us-central1.run.app
