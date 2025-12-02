@@ -159,7 +159,7 @@ All code, HTML, images, and supporting files are in the repository.
 
 
 youtube link - https://youtu.be/-2_29GL_3lg
-
+Proposal - https://github.com/Sallapalli-Prajwal/Fashion.AI/wiki
 
 
 ---
