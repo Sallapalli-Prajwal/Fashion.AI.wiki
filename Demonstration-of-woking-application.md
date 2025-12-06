@@ -155,7 +155,11 @@ All code, HTML, images, and supporting files are in the repository.
 
 <img width="1909" height="964" alt="Screenshot 2025-12-02 001240" src="https://github.com/user-attachments/assets/b1c76cf0-140d-4b65-a89b-2f12c56ec47f" />
 
+<img width="791" height="873" alt="Screenshot 2025-12-05 170728" src="https://github.com/user-attachments/assets/ea24779b-2244-41c7-93ca-529293af91f8" />
 
+<img width="1893" height="963" alt="Screenshot 2025-12-05 170355" src="https://github.com/user-attachments/assets/46d280ad-d15a-49a4-a94b-d43600bda260" />
+<img width="1905" height="960" alt="Screenshot 2025-12-05 170408" src="https://github.com/user-attachments/assets/343ac0bf-a0f6-4996-bd3e-54f7d89ecbd1" />
+<img width="1919" height="966" alt="Screenshot 2025-12-05 170427" src="https://github.com/user-attachments/assets/5bc8feb3-5cde-4f4f-9efc-fc66417cd58c" />
 
 
 youtube link - https://youtu.be/-2_29GL_3lg
